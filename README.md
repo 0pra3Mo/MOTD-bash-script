@@ -1,4 +1,4 @@
-# A simple MOTD bash-script for the terminal with x11
+# A simple MOTD bash script for the terminal with x11
 
 ### *Includes: greetings of user, current time and date, tip for loading in x11 and weather from "wttr.in"*
 
